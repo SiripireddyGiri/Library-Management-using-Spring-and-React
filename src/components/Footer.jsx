@@ -12,7 +12,7 @@ export default function Footer() {
         <b>Email:</b> Siripireddygirikumar3@email.com | 
         <b> Phone:</b> +91-9380154162
       </p>
-      <p>© {new Date().getFullYear()} All Rights Reserved.</p>
+      <p>© {new Date().getFullYear()} All Rights Reserved!</p>
     </footer>
   );
 }
